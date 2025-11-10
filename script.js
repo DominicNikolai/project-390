@@ -1,8 +1,8 @@
 window.onload = function () {
-  const ANIMDURATION = 2.5; // in seconds, no warranty
+  const ANIMDURATION = 2.5; 
   const RADIUSMIN = 2;
   const RADIUSMAX = 10;
-  const MARGIN = 1; // between dots
+  const MARGIN = 1;
 
   let canv, ctx;
   let maxx, maxy;
