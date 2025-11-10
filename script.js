@@ -7,9 +7,6 @@ window.onload = function () {
   let maxx, maxy;
   let events;
   let firstRun = true;
-
-  /* shortcuts for Math */
-
   const mrandom = Math.random;
   const mfloor = Math.floor;
   const mround = Math.round;
