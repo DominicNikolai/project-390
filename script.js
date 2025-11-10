@@ -1,7 +1,5 @@
-'use strict';
 window.onload = function () {
   const ANIMDURATION = 2.5; // in seconds, no warranty
-
   const RADIUSMIN = 2;
   const RADIUSMAX = 10;
   const MARGIN = 1; // between dots
