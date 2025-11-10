@@ -3,11 +3,9 @@ window.onload = function () {
   const RADIUSMIN = 2;
   const RADIUSMAX = 10;
   const MARGIN = 1;
-
   let canv, ctx;
   let maxx, maxy;
   let events;
-
   let firstRun = true;
 
   /* shortcuts for Math */
